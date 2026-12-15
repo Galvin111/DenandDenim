@@ -1,0 +1,105 @@
+/*
+  DEN & DENIM: THE LIST OF FINDS ON THE WEBSITE
+  This is the only file you need to change to add finds. Every page reads from it.
+
+  To add a find:
+    1. Put the photo in the "img" folder. Use your own photo, 4:5 (1080 x 1350), face out of frame.
+       Name it with dashes, like  mushroom-lamp-desk.jpg
+    2. Copy one block in "items" below (from { to },) and paste it at the top of the list.
+    3. Change the values:
+       id     short name with dashes, no spaces. Must be different from every other id.
+       name   the item name people see.
+       cat    "fits" for outfits, "room" for room decor.
+       piece  the small label on the photo: "Top", "Bottoms", "Shoes", "Extras", "Lighting", "Shelf"...
+       photo  "img/your-photo.jpg", or "" if there is no photo yet.
+       alt    what the photo shows, in a sentence (helps Google and people using screen readers).
+       note   one honest line: what you can see, how it is styled. No prices, no ratings, no review counts.
+       link   your Amazon SiteStripe link (amzn.to/... or amazon.com/...?tag=...). "" until you have it.
+       added  today's date as "YYYY-MM-DD". Newest finds show first.
+       look   the id of an outfit in "looks" that this piece is part of, or "".
+    4. Save, then upload the whole folder again (drag it into Netlify under Deploys).
+
+  Keep the quotes and commas exactly as they are in the other blocks.
+*/
+window.DEN_DENIM = {
+  site: {
+    pinterest: "https://www.pinterest.com/denanddenim/", // change to your real Pinterest profile link
+    tiktok: "https://www.tiktok.com/@denanddenim",        // change to your real TikTok profile link
+    email: ""                                           // optional: a contact email for the About page
+  },
+
+  items: [
+    {
+      id: "graffiti-tee",
+      name: "Oversized graffiti graphic tee",
+      cat: "fits",
+      piece: "Top",
+      photo: "img/graffiti-tee-fit.jpg",
+      alt: "Black oversized tee with a Japanese text and photo print, worn with light-wash baggy jeans and olive sneakers",
+      note: "Black oversized tee with a Japanese text and photo print on the front. Dropped shoulders, relaxed boxy cut.",
+      link: "https://link.amazon/B0aupfR1P",
+      added: "2026-12-14",
+      look: "graffiti-fit"
+    },
+    {
+      id: "skeleton-waffle-long-sleeve",
+      name: "Skeleton graphic waffle long sleeve",
+      cat: "fits",
+      piece: "Top",
+      photo: "img/skeleton-waffle-fit.jpg",
+      alt: "Cream waffle-knit long sleeve with a black X-ray skeleton print, worn with washed black wide-leg jeans and wheat work boots",
+      note: "Cream waffle knit with an X-ray skeleton print across the chest and down both sleeves. Boxy fit that sits at the belt.",
+      link: "https://link.amazon/B03ZhjwQk",
+      added: "2026-12-14",
+      look: "skeleton-fit"
+    },
+    {
+      id: "oversized-sweatshirt",
+      name: "Oversized unisex streetwear sweatshirt",
+      cat: "fits",
+      piece: "Top",
+      photo: "",
+      alt: "",
+      note: "Relaxed pullover for layering over tees and under jackets. Unisex sizing, so check the size chart before you order.",
+      link: "https://link.amazon/B09KBkAIj",
+      added: "2026-12-14",
+      look: ""
+    }
+  ],
+
+  /*
+    LOOKS: one full outfit, for the "Shop the look" pages.
+    Pins that show several pieces link to  look.html#the-look-id
+    In "pieces", use  item: "an-item-id"  for a find from the list above,
+    or  name: "..." for a piece that is only there to show the styling (no button).
+    Add  link: "..."  to such a piece only if you start selling it too.
+  */
+  looks: [
+    {
+      id: "graffiti-fit",
+      title: "Graphic tee + baggy denim",
+      photo: "img/graffiti-tee-fit.jpg",
+      alt: "Full outfit: black oversized graphic tee, light-wash baggy jeans, olive sneakers, pearl cross necklace and gold rings",
+      intro: "An easy summer-to-fall streetwear fit. The oversized graphic tee carries it; light-wash baggy jeans keep it relaxed.",
+      pieces: [
+        { piece: "Top", item: "graffiti-tee" },
+        { piece: "Bottoms", name: "Light-wash baggy jeans" },
+        { piece: "Shoes", name: "Olive high-top sneakers" },
+        { piece: "Extras", name: "Pearl cross necklace and gold rings" }
+      ]
+    },
+    {
+      id: "skeleton-fit",
+      title: "Skeleton long sleeve + black wide-legs",
+      photo: "img/skeleton-waffle-fit.jpg",
+      alt: "Full outfit: cream skeleton-print waffle long sleeve, washed black wide-leg jeans, black belt with carabiner clip and wheat work boots",
+      intro: "A grunge-leaning fit for cooler days: the skeleton print up top, washed black wide-legs and wheat work boots.",
+      pieces: [
+        { piece: "Top", item: "skeleton-waffle-long-sleeve" },
+        { piece: "Bottoms", name: "Washed black wide-leg jeans" },
+        { piece: "Shoes", name: "Wheat work boots" },
+        { piece: "Extras", name: "Black belt with carabiner clip" }
+      ]
+    }
+  ]
+};
