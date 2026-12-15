@@ -15,9 +15,13 @@
        alt    what the photo shows, in a sentence (helps Google and people using screen readers).
        note   one honest line: what you can see, how it is styled. No prices, no ratings, no review counts.
        link   your Amazon SiteStripe link (amzn.to/... or amazon.com/...?tag=...). "" until you have it.
+       link2  optional: a second Amazon link for another piece in the same photo (like the pants).
+       label, label2  optional: which piece each link is for, like "tee" and "jeans".
+              The buttons then read "View tee on Amazon" and "View jeans on Amazon".
        added  today's date as "YYYY-MM-DD". Newest finds show first.
        look   the id of an outfit in "looks" that this piece is part of, or "".
-    4. Save, then upload the whole folder again (drag it into Netlify under Deploys).
+    4. Save, then in Terminal run:  git add .  then  git commit -m "Add new find"  then  git push
+       Netlify updates the live site by itself about a minute later.
 
   Keep the quotes and commas exactly as they are in the other blocks.
 */
@@ -31,13 +35,16 @@ window.DEN_DENIM = {
   items: [
     {
       id: "graffiti-tee",
-      name: "Oversized graffiti graphic tee",
+      name: "Oversized graffiti tee + baggy jeans",
       cat: "fits",
-      piece: "Top",
+      piece: "Top + Bottoms",
       photo: "img/graffiti-tee-fit.jpg",
       alt: "Black oversized tee with a Japanese text and photo print, worn with light-wash baggy jeans and olive sneakers",
-      note: "Black oversized tee with a Japanese text and photo print on the front. Dropped shoulders, relaxed boxy cut.",
+      note: "Black oversized tee with a Japanese text and photo print, dropped shoulders and a boxy cut. Paired with light-wash baggy jeans that stack over the sneakers.",
       link: "https://link.amazon/B0aupfR1P",
+      label: "tee",
+      link2: "https://link.amazon/B08ubuSle",
+      label2: "jeans",
       added: "2026-12-14",
       look: "graffiti-fit"
     },
@@ -82,8 +89,8 @@ window.DEN_DENIM = {
       alt: "Full outfit: black oversized graphic tee, light-wash baggy jeans, olive sneakers, pearl cross necklace and gold rings",
       intro: "An easy summer-to-fall streetwear fit. The oversized graphic tee carries it; light-wash baggy jeans keep it relaxed.",
       pieces: [
-        { piece: "Top", item: "graffiti-tee" },
-        { piece: "Bottoms", name: "Light-wash baggy jeans" },
+        { piece: "Top", item: "graffiti-tee", name: "Oversized graffiti graphic tee" },
+        { piece: "Bottoms", name: "Light-wash baggy jeans", link: "https://link.amazon/B08ubuSle" },
         { piece: "Shoes", name: "Olive high-top sneakers" },
         { piece: "Extras", name: "Pearl cross necklace and gold rings" }
       ]

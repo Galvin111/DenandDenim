@@ -12,8 +12,8 @@
   const newest = list => [...list].sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')));
   const mark = '<svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><path class="pk" d="M14 12 H86 V63 L50 90 L14 63 Z" stroke-width="6" stroke-linejoin="round"/><path class="st" d="M24 22 H76 V58 L50 78 L24 58 Z" stroke-width="3" stroke-dasharray="5 4" stroke-linejoin="round"/><path class="rf" d="M33 57 L50 40 L67 57" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle class="rv" cx="14" cy="12" r="6"/><circle class="rv" cx="86" cy="12" r="6"/></svg>';
 
-  const buy = (u, name) => ok(u)
-    ? `<a class="btn red buy" href="${esc(u.trim())}" target="_blank" rel="sponsored nofollow noopener">View on Amazon<span class="vh">: ${esc(name)} (opens Amazon)</span></a>`
+  const buy = (u, name, label) => ok(u)
+    ? `<a class="btn red buy" href="${esc(u.trim())}" target="_blank" rel="sponsored nofollow noopener">View ${label ? esc(label) + ' ' : ''}on Amazon<span class="vh">: ${esc(name)} (opens Amazon)</span></a>`
     : '<span class="btn buy off">Link coming soon</span>';
 
   const photo = (src, alt, chip, href) => {
@@ -29,12 +29,12 @@
     return `<article class="card">${photo(i.photo, i.alt, i.piece, lk ? lookHref(i.look) : '')}
       <div class="bd"><h3>${esc(i.name)}</h3><p>${esc(i.note)}</p>
       ${lk ? `<a class="fit" href="${lookHref(i.look)}">See the full fit</a>` : ''}
-      ${buy(i.link, i.name)}</div></article>`;
+      ${buy(i.link, i.name, i.label)}${i.link2 ? buy(i.link2, i.name, i.label2) : ''}</div></article>`;
   };
 
   const piece = p => {
     const it = p.item && itemById[p.item];
-    return { label: p.piece || (it && it.piece) || '', name: it ? it.name : (p.name || ''), link: it ? it.link : p.link, sold: !!(it || ok(p.link)) };
+    return { label: p.piece || (it && it.piece) || '', name: p.name || (it ? it.name : ''), link: it ? it.link : p.link, sold: !!(it || ok(p.link)) };
   };
 
   const lookCard = l => `<article class="look">${photo(l.photo, l.alt, '', lookHref(l.id))}
