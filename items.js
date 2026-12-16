@@ -34,6 +34,32 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "black-ny-cap",
+      name: "Black NY fitted cap",
+      cat: "fits",
+      piece: "Cap",
+      photo: "img/ny-cap-fit.jpg",
+      alt: "Black fitted cap with a white NY logo, worn with a faded maroon distressed tee over a purple plaid shirt, vintage-wash baggy jeans and grey canvas sneakers",
+      note: "Black fitted cap with a white embroidered NY logo and a flat brim, worn low. Finishes a faded maroon tee and vintage-wash baggy jeans.",
+      link: "https://link.amazon/B08gk2yKT",
+      label: "cap",
+      added: "2026-12-17",
+      look: "ny-cap-fit"
+    },
+    {
+      id: "black-leather-jacket",
+      name: "Black leather bomber jacket",
+      cat: "fits",
+      piece: "Jacket",
+      photo: "img/leather-jacket-fit.jpg",
+      alt: "Black leather bomber jacket with a pointed collar, worn open over a white ribbed tank with charcoal pleated wide-leg trousers and chunky black loafers",
+      note: "Black leather bomber with a pointed collar, contrast stitching and ribbed cuffs and hem. Worn open over a white ribbed tank with charcoal pleated wide-legs.",
+      link: "https://link.amazon/B0dzkDqAh",
+      label: "jacket",
+      added: "2026-12-17",
+      look: "leather-jacket-fit"
+    },
+    {
       id: "black-fleece-jacket",
       name: "Black fleece jacket + tie + wide-leg jeans",
       cat: "fits",
@@ -93,18 +119,6 @@ window.DEN_DENIM = {
       link: "https://link.amazon/B03ZhjwQk",
       added: "2026-12-14",
       look: "skeleton-fit"
-    },
-    {
-      id: "oversized-sweatshirt",
-      name: "Oversized unisex streetwear sweatshirt",
-      cat: "fits",
-      piece: "Top",
-      photo: "",
-      alt: "",
-      note: "Relaxed pullover for layering over tees and under jackets. Unisex sizing, so check the size chart before you order.",
-      link: "https://link.amazon/B09KBkAIj",
-      added: "2026-12-14",
-      look: ""
     }
   ],
 
@@ -116,6 +130,35 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "ny-cap-fit",
+      title: "NY cap + faded tee + baggy denim",
+      photo: "img/ny-cap-fit.jpg",
+      alt: "Full outfit: black NY fitted cap, faded maroon distressed tee, purple plaid shirt underneath, silver dog tag chain, brown leather belt, vintage-wash baggy jeans and grey canvas sneakers",
+      intro: "Y2K skater energy. A black NY cap up top, a faded maroon tee over a plaid layer and vintage-wash baggy jeans stacked over canvas sneakers.",
+      pieces: [
+        { piece: "Cap", item: "black-ny-cap", name: "Black NY fitted cap" },
+        { piece: "Top", name: "Faded maroon distressed tee" },
+        { piece: "Layer", name: "Purple plaid shirt" },
+        { piece: "Bottoms", name: "Vintage-wash baggy jeans" },
+        { piece: "Shoes", name: "Grey canvas high-top sneakers" },
+        { piece: "Extras", name: "Silver dog tag chain, brown leather belt and silver watch" }
+      ]
+    },
+    {
+      id: "leather-jacket-fit",
+      title: "Leather bomber + charcoal pleated trousers",
+      photo: "img/leather-jacket-fit.jpg",
+      alt: "Full outfit: black leather bomber jacket, white ribbed tank, gold cross necklace, charcoal pleated wide-leg trousers and chunky black loafers",
+      intro: "A dressed-up city fit. The black leather bomber does the work; a white tank and charcoal pleated wide-legs keep it clean.",
+      pieces: [
+        { piece: "Jacket", item: "black-leather-jacket", name: "Black leather bomber jacket" },
+        { piece: "Top", name: "White ribbed tank" },
+        { piece: "Bottoms", name: "Charcoal pleated wide-leg trousers" },
+        { piece: "Shoes", name: "Chunky black leather loafers" },
+        { piece: "Extras", name: "Gold cross necklace, rings and watch" }
+      ]
+    },
     {
       id: "fleece-tie-fit",
       title: "Shirt and tie + black wide-leg denim",
