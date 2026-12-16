@@ -64,6 +64,24 @@
     hero.innerHTML = `<a href="${lookHref(looks[0].id)}"><img src="${esc(looks[0].photo)}" alt="${esc(looks[0].alt)}"></a><span class="chip">Fit check</span>`;
   }
 
+  // small hero photo: the newest room find once there is one, until then the second look
+  const side = document.getElementById('sideshot');
+  if (side) {
+    const r = newest(items.filter(i => i.cat === 'room' && i.photo))[0];
+    const l = looks[1] && looks[1].photo ? looks[1] : null;
+    if (r) {
+      side.href = 'room.html';
+      side.innerHTML = `<img src="${esc(r.photo)}" alt="${esc(r.alt)}"><span class="chip">Room</span>`;
+    } else if (l) {
+      side.href = lookHref(l.id);
+      side.innerHTML = `<img src="${esc(l.photo)}" alt="${esc(l.alt)}"><span class="chip">Shop the look</span>`;
+    } else side.hidden = true;
+  }
+
+  // room sections and buttons stay hidden until there is a room find
+  const hasRoom = items.some(i => i.cat === 'room');
+  for (const el of document.querySelectorAll('[data-ifroom]')) el.hidden = !hasRoom;
+
   // one look page: look.html#look-id
   const page = document.getElementById('lookpage');
   if (page) {

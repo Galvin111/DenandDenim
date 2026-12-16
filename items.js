@@ -34,6 +34,23 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "black-fleece-jacket",
+      name: "Black fleece jacket + tie + wide-leg jeans",
+      cat: "fits",
+      piece: "Jacket + Tie + Jeans",
+      photo: "img/fleece-tie-fit.jpg",
+      alt: "Black full-zip fleece jacket over a white button-up shirt and black tie, worn with washed black wide-leg jeans, a black belt and black leather shoes",
+      note: "Black full-zip fleece with a stand collar, worn open over a white shirt and a black tie. Washed black wide-leg jeans with a long hem that pools over black leather shoes.",
+      link: "https://link.amazon/B05otSGe2",
+      label: "jacket",
+      link2: "https://link.amazon/B0hUlGFus",
+      label2: "tie",
+      link3: "https://link.amazon/B0gobNWfO",
+      label3: "jeans",
+      added: "2026-12-16",
+      look: "fleece-tie-fit"
+    },
+    {
       id: "carhartt-jacket",
       name: "Carhartt sherpa-hood jacket + cream pleated pants",
       cat: "fits",
@@ -99,6 +116,21 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "fleece-tie-fit",
+      title: "Shirt and tie + black wide-leg denim",
+      photo: "img/fleece-tie-fit.jpg",
+      alt: "Full outfit: black full-zip fleece jacket, white button-up shirt, black tie, black belt with a silver buckle, washed black wide-leg jeans and black leather shoes",
+      intro: "Office-core with a street edge. A white shirt and black tie under a zip fleece, grounded by washed black wide-leg denim.",
+      pieces: [
+        { piece: "Jacket", item: "black-fleece-jacket", name: "Black full-zip fleece jacket" },
+        { piece: "Shirt", name: "White button-up shirt" },
+        { piece: "Tie", name: "Black tie", link: "https://link.amazon/B0hUlGFus" },
+        { piece: "Bottoms", name: "Washed black wide-leg jeans", link: "https://link.amazon/B0gobNWfO" },
+        { piece: "Shoes", name: "Black leather shoes" },
+        { piece: "Extras", name: "Black belt with a silver buckle" }
+      ]
+    },
     {
       id: "carhartt-fit",
       title: "Carhartt jacket + cream pleated pants",
