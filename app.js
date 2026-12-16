@@ -29,7 +29,7 @@
     return `<article class="card">${photo(i.photo, i.alt, i.piece, lk ? lookHref(i.look) : '')}
       <div class="bd"><h3>${esc(i.name)}</h3><p>${esc(i.note)}</p>
       ${lk ? `<a class="fit" href="${lookHref(i.look)}">See the full fit</a>` : ''}
-      ${buy(i.link, i.name, i.label)}${i.link2 ? buy(i.link2, i.name, i.label2) : ''}</div></article>`;
+      ${buy(i.link, i.name, i.label)}${i.link2 ? buy(i.link2, i.name, i.label2) : ''}${i.link3 ? buy(i.link3, i.name, i.label3) : ''}</div></article>`;
   };
 
   const piece = p => {

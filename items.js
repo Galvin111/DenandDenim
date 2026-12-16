@@ -15,8 +15,8 @@
        alt    what the photo shows, in a sentence (helps Google and people using screen readers).
        note   one honest line: what you can see, how it is styled. No prices, no ratings, no review counts.
        link   your Amazon SiteStripe link (amzn.to/... or amazon.com/...?tag=...). "" until you have it.
-       link2  optional: a second Amazon link for another piece in the same photo (like the pants).
-       label, label2  optional: which piece each link is for, like "tee" and "jeans".
+       link2, link3  optional: more Amazon links for other pieces in the same photo (like the pants).
+       label, label2, label3  optional: which piece each link is for, like "tee" and "jeans".
               The buttons then read "View tee on Amazon" and "View jeans on Amazon".
        added  today's date as "YYYY-MM-DD". Newest finds show first.
        look   the id of an outfit in "looks" that this piece is part of, or "".
@@ -33,6 +33,23 @@ window.DEN_DENIM = {
   },
 
   items: [
+    {
+      id: "carhartt-jacket",
+      name: "Carhartt sherpa-hood jacket + cream pleated pants",
+      cat: "fits",
+      piece: "Jacket + Pants + Chain",
+      photo: "img/carhartt-jacket-fit.jpg",
+      alt: "Brown Carhartt canvas jacket with a sherpa-lined hood over a white tee, worn with cream pleated wide-leg pants, a layered silver star chain and black sneakers",
+      note: "Brown duck-canvas Carhartt with a sherpa-lined hood and snap chest pockets, worn over a white tee. Cream pleated wide-legs with a three-layer silver star chain at the hip.",
+      link: "https://link.amazon/B0eUG256m",
+      label: "jacket",
+      link2: "https://link.amazon/B07tPrp3k",
+      label2: "pants",
+      link3: "https://link.amazon/B0ezCFVgC",
+      label3: "chain",
+      added: "2026-12-16",
+      look: "carhartt-fit"
+    },
     {
       id: "graffiti-tee",
       name: "Oversized graffiti tee + baggy jeans",
@@ -82,6 +99,21 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "carhartt-fit",
+      title: "Carhartt jacket + cream pleated pants",
+      photo: "img/carhartt-jacket-fit.jpg",
+      alt: "Full outfit: brown Carhartt canvas jacket with a sherpa-lined hood, white graphic tee, chunky silver chain necklace, cream pleated wide-leg pants, layered silver star chain and black sneakers",
+      intro: "A cold-weather workwear fit. The brown canvas jacket carries it; cream pleated wide-legs and a layered star chain keep it light.",
+      pieces: [
+        { piece: "Jacket", item: "carhartt-jacket", name: "Carhartt Bartlett jacket with sherpa hood" },
+        { piece: "Top", name: "White graphic tee" },
+        { piece: "Bottoms", name: "Cream pleated wide-leg pants", link: "https://link.amazon/B07tPrp3k" },
+        { piece: "Chain", name: "Three-layer silver star pants chain", link: "https://link.amazon/B0ezCFVgC" },
+        { piece: "Shoes", name: "Black sneakers" },
+        { piece: "Extras", name: "Chunky silver chain necklace and silver watch" }
+      ]
+    },
     {
       id: "graffiti-fit",
       title: "Graphic tee + baggy denim",
