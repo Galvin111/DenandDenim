@@ -15,8 +15,8 @@
        alt    what the photo shows, in a sentence (helps Google and people using screen readers).
        note   one honest line: what you can see, how it is styled. No prices, no ratings, no review counts.
        link   your Amazon SiteStripe link (amzn.to/... or amazon.com/...?tag=...). "" until you have it.
-       link2, link3  optional: more Amazon links for other pieces in the same photo (like the pants).
-       label, label2, label3  optional: which piece each link is for, like "tee" and "jeans".
+       link2, link3, link4  optional: more Amazon links for other pieces in the same photo (like the pants).
+       label, label2, label3, label4  optional: which piece each link is for, like "tee" and "jeans".
               The buttons then read "View tee on Amazon" and "View jeans on Amazon".
        added  today's date as "YYYY-MM-DD". Newest finds show first.
        look   the id of an outfit in "looks" that this piece is part of, or "".
@@ -33,6 +33,25 @@ window.DEN_DENIM = {
   },
 
   items: [
+    {
+      id: "black-white-den",
+      name: "8-ball rug + mushroom lamp + checker throw + street sign",
+      cat: "room",
+      piece: "Rug + Lamp + Throw + Sign",
+      photo: "img/black-white-den-room.jpg",
+      alt: "Small dark bedroom with a round black 8-ball rug, a glowing orange mushroom lamp on a black side table, a black and white checkered throw on a black bed and green street signs above framed posters",
+      note: "Round black 8-ball rug at the foot of the bed, a glowing mushroom lamp on the side table, a checkered throw over black bedding and green street signs over the desk. The lamp and throw are close matches.",
+      link: "https://link.amazon/B02K3bJb",
+      label: "rug",
+      link2: "https://link.amazon/B0hPdQDf2",
+      label2: "lamp",
+      link3: "https://link.amazon/B0auqmUFF",
+      label3: "throw",
+      link4: "https://link.amazon/B01tD3hHN",
+      label4: "street sign",
+      added: "2026-12-18",
+      look: "black-white-den"
+    },
     {
       id: "black-ny-cap",
       name: "Black NY fitted cap",
@@ -213,6 +232,20 @@ window.DEN_DENIM = {
         { piece: "Bottoms", name: "Washed black wide-leg jeans" },
         { piece: "Shoes", name: "Wheat work boots" },
         { piece: "Extras", name: "Black belt with carabiner clip" }
+      ]
+    },
+    {
+      id: "black-white-den",
+      title: "Black and white den",
+      photo: "img/black-white-den-room.jpg",
+      alt: "Full room: round black 8-ball rug, glowing orange mushroom lamp, black and white checkered throw on a black bed, green street signs, framed black and white posters and a wood desk with white drawers",
+      intro: "A moody black and white room with warm light. The 8-ball rug and checker throw carry the pattern; the mushroom lamp and street signs add colour.",
+      pieces: [
+        { piece: "Rug", item: "black-white-den", name: "Round black 8-ball rug" },
+        { piece: "Lamp", name: "Glowing mushroom lamp (close match)", link: "https://link.amazon/B0hPdQDf2" },
+        { piece: "Throw", name: "Graphic throw blanket (close match)", link: "https://link.amazon/B0auqmUFF" },
+        { piece: "Wall", name: "Green street sign", link: "https://link.amazon/B01tD3hHN" },
+        { piece: "Extras", name: "Framed black and white posters, floating shelf and plants" }
       ]
     }
   ]
