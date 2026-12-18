@@ -34,6 +34,134 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "black-tee-pink-sweatpants",
+      name: "Black crewneck tee + pink wide-leg sweatpants",
+      cat: "fits",
+      piece: "Tee + Sweatpants",
+      photo: "img/pink-sweatpants-fit.jpg",
+      alt: "Black crewneck tee worn with pink wide-leg sweatpants with a cream drawstring, a white paisley bandana and grey and white chunky sneakers",
+      note: "Plain black crewneck tee with a slim fit through the chest. Washed pink wide-leg sweatpants with a cream drawstring and a small star print at the pocket.",
+      link: "https://link.amazon/B01EAdNLX",
+      label: "tee",
+      link2: "https://link.amazon/B0cYcaEjO",
+      label2: "sweatpants",
+      added: "2026-12-19",
+      look: "pink-sweatpants-fit"
+    },
+    {
+      id: "acid-wash-tank-grey-sweatpants",
+      name: "Acid-wash sleeveless tee + grey wide-leg sweatpants + wheat boots",
+      cat: "fits",
+      piece: "Tank + Sweatpants + Boots",
+      photo: "img/sleeveless-tank-fit.jpg",
+      alt: "Brown acid-wash sleeveless tee worn with heather grey wide-leg sweatpants, wheat work boots, a black paisley bandana, black sunglasses and a silver chain",
+      note: "Brown acid-wash sleeveless tee with a loose cut and raw armholes. Heather grey wide-leg sweatpants that stack over wheat work boots. The tank comes in a 4-pack.",
+      link: "https://link.amazon/B0esBpdRe",
+      label: "tank",
+      link2: "https://link.amazon/B09yaiJNO",
+      label2: "sweatpants",
+      link3: "https://link.amazon/B0hAX5myD",
+      label3: "boots",
+      added: "2026-12-19",
+      look: "sleeveless-tank-fit"
+    },
+    {
+      id: "white-tee-baggy-jeans",
+      name: "White tee + vintage-wash baggy jeans + wheat boots",
+      cat: "fits",
+      piece: "Tee + Jeans + Boots",
+      photo: "img/white-tee-baggy-jeans-fit.jpg",
+      alt: "Plain white tee tucked into vintage-wash baggy jeans with whiskering, a black belt, a silver chain, a silver watch and wheat work boots",
+      note: "Plain white tee, front-tucked into baggy jeans with a dirty vintage wash and heavy whiskering. The wide legs stack over wheat work boots.",
+      link: "https://link.amazon/B08RzLvOw",
+      label: "tee",
+      link2: "https://link.amazon/B06nEM8d0",
+      label2: "jeans",
+      link3: "https://link.amazon/B0f7z0EK4",
+      label3: "boots",
+      added: "2026-12-19",
+      look: "white-tee-jeans-fit"
+    },
+    {
+      id: "black-tee-spider-jorts",
+      name: "Black fitted tee + spider-web jorts",
+      cat: "fits",
+      piece: "Tee + Jorts",
+      photo: "img/spider-jorts-fit.jpg",
+      alt: "Black fitted tee worn with faded dark-wash baggy jorts printed with a spider and web, a black oval-buckle belt, a wallet chain, white socks and black sneakers",
+      note: "Black fitted tee with short sleeves. Faded dark-wash baggy jorts with a spider and web print down the legs, long enough to sit below the knee.",
+      link: "https://link.amazon/B0dsWB2Jh",
+      label: "tee",
+      link2: "https://link.amazon/B06Kb8UjM",
+      label2: "jorts",
+      added: "2026-12-19",
+      look: "spider-jorts-fit"
+    },
+    {
+      id: "red-ny-cap-grey-crewneck",
+      name: "Red NY cap + grey oversized crewneck",
+      cat: "fits",
+      piece: "Cap + Crewneck",
+      photo: "img/grey-crewneck-fit.jpg",
+      alt: "Red NY baseball cap with a white logo, worn with a heather grey oversized crewneck sweatshirt, black long shorts, white crew socks and black high-top canvas sneakers",
+      note: "Red NY cap with a white embroidered logo. Heather grey oversized crewneck with dropped shoulders, over black long shorts and white socks.",
+      link: "https://link.amazon/B0fADFcyF",
+      label: "cap",
+      link2: "https://link.amazon/B00jShOqi",
+      label2: "crewneck",
+      added: "2026-12-19",
+      look: "grey-crewneck-fit"
+    },
+    {
+      id: "black-shirt-pleated-trousers",
+      name: "Black button-up shirt + black pleated wide-leg trousers",
+      cat: "fits",
+      piece: "Shirt + Trousers",
+      photo: "img/black-shirt-pleated-fit.jpg",
+      alt: "Black button-up shirt worn open at the collar with sleeves rolled, tucked into high-waisted black pleated wide-leg trousers with a black leather belt and black shoes",
+      note: "Black button-up with a soft drape, worn open at the collar with rolled sleeves. Tucked into high-waisted black pleated wide-legs that fall straight to the shoes.",
+      link: "https://link.amazon/B0a5nwiGb",
+      label: "shirt",
+      link2: "https://link.amazon/B0gEZEtqC",
+      label2: "trousers",
+      added: "2026-12-18",
+      look: "black-shirt-fit"
+    },
+    {
+      id: "sneaker-wall-room",
+      name: "Pipe clothing rack + LED sneaker shelves + sneaker boxes + digital clock",
+      cat: "room",
+      piece: "Rack + Shelves + Storage + Clock",
+      photo: "img/sneaker-wall-room.jpg",
+      alt: "Bedroom with a black pipe clothing rack and shelf holding black and grey tees, clear LED wall shelves displaying sneakers beside a tall mirror, six clear drop-front sneaker boxes stacked three over three and a digital clock on a black dresser",
+      note: "Black pipe clothing rack with a shelf on top for plants and figures. Clear wall shelves light up each pair, six clear sneaker boxes stack three over three on the floor and a digital clock sits on the dresser.",
+      link: "https://link.amazon/B076fprBs",
+      label: "rack",
+      link2: "https://link.amazon/B02dtlEcy",
+      label2: "shelves",
+      link3: "https://link.amazon/B0cK5WfOG",
+      label3: "sneaker boxes",
+      link4: "https://link.amazon/B03BwoO3r",
+      label4: "clock",
+      added: "2026-12-18",
+      look: "sneaker-wall-room"
+    },
+    {
+      id: "black-cable-knit-quarter-zip",
+      name: "Black cable-knit quarter-zip + grey sweatpants",
+      cat: "fits",
+      piece: "Sweater + Sweatpants",
+      photo: "img/cable-knit-zip-fit.jpg",
+      alt: "Black cable-knit quarter-zip sweater over a white tee, worn with heather grey straight-leg sweatpants, a dark green cap and white leather sneakers",
+      note: "Black cable-knit quarter-zip with a stand collar and ribbed hem, over a white tee. Heather grey straight-leg sweatpants with a drawstring, long enough to break over white sneakers.",
+      link: "https://link.amazon/B05oUT3Il",
+      label: "sweater",
+      link2: "https://link.amazon/B02vXNx9j",
+      label2: "sweatpants",
+      added: "2026-12-18",
+      look: "cable-knit-fit"
+    },
+    {
       id: "black-white-den",
       name: "8-ball rug + mushroom lamp + checker throw + street sign",
       cat: "room",
@@ -150,6 +278,106 @@ window.DEN_DENIM = {
   */
   looks: [
     {
+      id: "pink-sweatpants-fit",
+      title: "Black tee + pink sweatpants",
+      photo: "img/pink-sweatpants-fit.jpg",
+      alt: "Full outfit: white paisley bandana, black crewneck tee, silver watch, pink wide-leg sweatpants with a cream drawstring and grey and white chunky sneakers",
+      intro: "One loud piece, everything else quiet. Pink wide-leg sweatpants carry the fit; a plain black tee and a white bandana keep it easy.",
+      pieces: [
+        { piece: "Top", item: "black-tee-pink-sweatpants", name: "Black crewneck tee" },
+        { piece: "Bottoms", name: "Pink wide-leg sweatpants", link: "https://link.amazon/B0cYcaEjO" },
+        { piece: "Head", name: "White paisley bandana" },
+        { piece: "Shoes", name: "Grey and white chunky sneakers" },
+        { piece: "Extras", name: "Silver watch" }
+      ]
+    },
+    {
+      id: "sleeveless-tank-fit",
+      title: "Acid-wash tank + grey sweatpants",
+      photo: "img/sleeveless-tank-fit.jpg",
+      alt: "Full outfit: black paisley bandana, black sunglasses, silver chain with pendants, brown acid-wash sleeveless tee, heather grey wide-leg sweatpants, silver bracelet and rings, and wheat work boots",
+      intro: "Summer comfy. A washed brown tank over wide grey sweatpants, with wheat boots and a black bandana to toughen it up.",
+      pieces: [
+        { piece: "Top", item: "acid-wash-tank-grey-sweatpants", name: "Brown acid-wash sleeveless tee" },
+        { piece: "Bottoms", name: "Heather grey wide-leg sweatpants", link: "https://link.amazon/B09yaiJNO" },
+        { piece: "Shoes", name: "Wheat work boots", link: "https://link.amazon/B0hAX5myD" },
+        { piece: "Head", name: "Black paisley bandana" },
+        { piece: "Extras", name: "Black sunglasses, silver chain with pendants, silver bracelet and rings" }
+      ]
+    },
+    {
+      id: "white-tee-jeans-fit",
+      title: "White tee + vintage baggy jeans",
+      photo: "img/white-tee-baggy-jeans-fit.jpg",
+      alt: "Full outfit: plain white tee, silver chain, silver watch, black belt, vintage-wash baggy jeans with whiskering and wheat work boots",
+      intro: "The classic. A clean white tee, the baggiest vintage-wash jeans you can find and wheat boots. Nothing else needed.",
+      pieces: [
+        { piece: "Top", item: "white-tee-baggy-jeans", name: "Plain white tee" },
+        { piece: "Bottoms", name: "Vintage-wash baggy jeans", link: "https://link.amazon/B06nEM8d0" },
+        { piece: "Shoes", name: "Wheat work boots", link: "https://link.amazon/B0f7z0EK4" },
+        { piece: "Belt", name: "Black leather belt" },
+        { piece: "Extras", name: "Silver chain and silver watch" }
+      ]
+    },
+    {
+      id: "spider-jorts-fit",
+      title: "Black tee + spider-web jorts",
+      photo: "img/spider-jorts-fit.jpg",
+      alt: "Full outfit: black beanie, layered silver chains, black fitted tee, black oval-buckle belt, silver wallet chain, faded spider-web print jorts, white socks and black sneakers",
+      intro: "Y2K summer. A fitted black tee over long spider-web jorts, with a wallet chain, white socks and all-black sneakers.",
+      pieces: [
+        { piece: "Top", item: "black-tee-spider-jorts", name: "Black fitted tee" },
+        { piece: "Bottoms", name: "Spider-web print baggy jorts", link: "https://link.amazon/B06Kb8UjM" },
+        { piece: "Head", name: "Black beanie" },
+        { piece: "Belt", name: "Black belt with an oval silver buckle" },
+        { piece: "Shoes", name: "Black sneakers with white crew socks" },
+        { piece: "Extras", name: "Layered silver chains, wallet chain and silver watch" }
+      ]
+    },
+    {
+      id: "grey-crewneck-fit",
+      title: "Red NY cap + grey crewneck + long shorts",
+      photo: "img/grey-crewneck-fit.jpg",
+      alt: "Full outfit: red NY baseball cap, black glasses, heather grey oversized crewneck sweatshirt, black long shorts, white crew socks and black high-top canvas sneakers",
+      intro: "Grey, black and one hit of red. An oversized crewneck over long black shorts, high-tops with white socks pulled up and a red NY cap.",
+      pieces: [
+        { piece: "Cap", item: "red-ny-cap-grey-crewneck", name: "Red NY baseball cap" },
+        { piece: "Top", name: "Heather grey oversized crewneck", link: "https://link.amazon/B00jShOqi" },
+        { piece: "Bottoms", name: "Black long shorts" },
+        { piece: "Shoes", name: "Black high-top canvas sneakers with white crew socks" },
+        { piece: "Extras", name: "Black glasses" }
+      ]
+    },
+    {
+      id: "black-shirt-fit",
+      title: "All-black shirt + pleated wide-legs",
+      photo: "img/black-shirt-pleated-fit.jpg",
+      alt: "Full outfit: black button-up shirt with rolled sleeves, gold pendant necklace, black leather belt, high-waisted black pleated wide-leg trousers, silver watch, gold bracelets and black shoes",
+      intro: "All black, all clean. A loose black shirt tucked into high-waisted pleated wide-legs, with gold and silver jewellery to break it up.",
+      pieces: [
+        { piece: "Shirt", item: "black-shirt-pleated-trousers", name: "Black button-up shirt" },
+        { piece: "Bottoms", name: "Black pleated wide-leg trousers", link: "https://link.amazon/B0gEZEtqC" },
+        { piece: "Belt", name: "Black leather belt" },
+        { piece: "Shoes", name: "Black leather shoes" },
+        { piece: "Extras", name: "Gold pendant necklace, gold bracelets, rings and silver watch" }
+      ]
+    },
+    {
+      id: "cable-knit-fit",
+      title: "Cable-knit quarter-zip + grey sweatpants",
+      photo: "img/cable-knit-zip-fit.jpg",
+      alt: "Full outfit: dark green cap, black cable-knit quarter-zip sweater, white tee, heather grey straight-leg sweatpants, silver watch and white leather sneakers",
+      intro: "Old-money comfort. A black cable-knit quarter-zip dresses up heather grey sweatpants; a dark green cap and clean white sneakers finish it.",
+      pieces: [
+        { piece: "Sweater", item: "black-cable-knit-quarter-zip", name: "Black cable-knit quarter-zip sweater" },
+        { piece: "Bottoms", name: "Heather grey straight-leg sweatpants", link: "https://link.amazon/B02vXNx9j" },
+        { piece: "Top", name: "White tee" },
+        { piece: "Cap", name: "Dark green baseball cap" },
+        { piece: "Shoes", name: "White leather sneakers" },
+        { piece: "Extras", name: "Silver watch" }
+      ]
+    },
+    {
       id: "ny-cap-fit",
       title: "NY cap + faded tee + baggy denim",
       photo: "img/ny-cap-fit.jpg",
@@ -246,6 +474,20 @@ window.DEN_DENIM = {
         { piece: "Throw", name: "Graphic throw blanket (close match)", link: "https://link.amazon/B0auqmUFF" },
         { piece: "Wall", name: "Green street sign", link: "https://link.amazon/B01tD3hHN" },
         { piece: "Extras", name: "Framed black and white posters, floating shelf and plants" }
+      ]
+    },
+    {
+      id: "sneaker-wall-room",
+      title: "Sneaker wall + open closet",
+      photo: "img/sneaker-wall-room.jpg",
+      alt: "Full room: black pipe clothing rack with a top shelf, black and grey tees on wooden hangers, clear LED sneaker shelves beside a black framed mirror, six clear sneaker boxes, a black dresser with a digital clock and a mushroom lamp, plants and black figures",
+      intro: "A collector's room. Sneakers go on lit wall shelves and in clear stacked boxes, and the tees hang on an open pipe rack instead of hiding in a closet.",
+      pieces: [
+        { piece: "Rack", item: "sneaker-wall-room", name: "Black pipe clothing rack with top shelf" },
+        { piece: "Shelves", name: "Clear LED sneaker display shelves", link: "https://link.amazon/B02dtlEcy" },
+        { piece: "Storage", name: "Clear drop-front sneaker boxes, 6 stacked 3 over 3", link: "https://link.amazon/B0cK5WfOG" },
+        { piece: "Clock", name: "Digital clock with temperature and date", link: "https://link.amazon/B03BwoO3r" },
+        { piece: "Extras", name: "Black dresser, tall black mirror, plants and black figures" }
       ]
     }
   ]
