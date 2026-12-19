@@ -34,6 +34,93 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "steve-rogers-fit",
+      name: "Steve Rogers fit: fitted cream tee + khaki chinos",
+      cat: "fits",
+      piece: "Tee + Pants",
+      photo: "img/steve-rogers-pin.jpg",
+      alt: "Fitted cream crewneck tee worn with relaxed khaki chinos and dark brown leather boots, a black leather jacket carried over one arm",
+      note: "Steve Rogers off duty. A fitted cream tee that hugs the shoulders and arms, over relaxed khaki chinos that break over brown boots.",
+      link: "https://link.amazon/B02AvMhps",
+      label: "tee",
+      link2: "https://link.amazon/B02cy9blM",
+      label2: "pants",
+      added: "2026-12-20",
+      look: "steve-rogers-fit"
+    },
+    {
+      id: "wolverine-fit",
+      name: "Wolverine fit: leather jacket + white tee + straight jeans",
+      cat: "fits",
+      piece: "Jacket + Tee + Jeans",
+      photo: "img/wolverine-pin.jpg",
+      alt: "Black leather cafe racer jacket over a white crewneck tee, worn with dark-wash straight jeans, a black leather belt and black lace-up boots",
+      note: "Logan's go-to. A black leather jacket worn open over a plain white tee, with dark-wash straight jeans and black lace-up boots.",
+      link: "https://link.amazon/B01BvSbtO",
+      label: "jacket",
+      link2: "https://link.amazon/B0eDFGVrV",
+      label2: "tee",
+      link3: "https://link.amazon/B01ZYhB0Z",
+      label3: "jeans",
+      added: "2026-12-20",
+      look: "wolverine-fit"
+    },
+    {
+      id: "rogue-fit",
+      name: "Rogue fit: brown leather jacket + mustard tank + olive mini skirt",
+      cat: "fits",
+      piece: "Jacket + Top + Skirt + Belt",
+      photo: "img/rogue-pin.jpg",
+      alt: "Oversized brown leather jacket over a mustard tank, worn with an olive mini skirt, a black double-grommet belt, sheer black tights, yellow gloves, a camo NY cap and black combat boots",
+      note: "Retro Rogue in street form. An oversized brown leather jacket over a mustard top, an olive mini skirt with a double-grommet belt, sheer tights and combat boots.",
+      link: "https://link.amazon/B0hJI3OIq",
+      label: "jacket",
+      link2: "https://link.amazon/B06GAgAU7",
+      label2: "top",
+      link3: "https://link.amazon/B07lg2W8l",
+      label3: "skirt",
+      link4: "https://link.amazon/B02EAbqvN",
+      label4: "belt",
+      added: "2026-12-20",
+      look: "rogue-fit"
+    },
+    {
+      id: "cyclops-fit",
+      name: "Cyclops fit: red shades + leather jacket + red tee + black baggy jeans",
+      cat: "fits",
+      piece: "Shades + Jacket + Tee + Jeans",
+      photo: "img/cyclops-pin.jpg",
+      alt: "Red-lens wraparound sunglasses, a black leather collared jacket over a red tee, washed black baggy jeans and red suede sneakers with white stripes",
+      note: "Cyclops without the visor. Red-lens shades, a black leather jacket over a deep red tee, and washed black baggy jeans with red sneakers.",
+      link: "https://link.amazon/B0dmLbofV",
+      label: "shades",
+      link2: "https://link.amazon/B01BvSbtO",
+      label2: "jacket",
+      link3: "https://link.amazon/B03M4ZlGX",
+      label3: "tee",
+      link4: "https://link.amazon/B0fDe2QTg",
+      label4: "jeans",
+      added: "2026-12-20",
+      look: "cyclops-fit"
+    },
+    {
+      id: "loki-fit",
+      name: "Loki fit: cream shirt + rust tie + brown pleated trousers",
+      cat: "fits",
+      piece: "Shirt + Tie + Trousers",
+      photo: "img/loki-pin.jpg",
+      alt: "Cream button-up shirt with a rust knit tie under a tan canvas jacket, worn with brown pleated wide-leg trousers, a black belt, brown boots and a cream and navy NY cap",
+      note: "Loki at the TVA, made casual. A cream shirt and rust tie under a tan jacket, with deep brown pleated wide-legs that pool over brown boots.",
+      link: "https://link.amazon/B0iudWaQO",
+      label: "shirt",
+      link2: "https://link.amazon/B06teOHNZ",
+      label2: "tie",
+      link3: "https://link.amazon/B08nrrDpw",
+      label3: "trousers",
+      added: "2026-12-20",
+      look: "loki-fit"
+    },
+    {
       id: "black-tee-pink-sweatpants",
       name: "Black crewneck tee + pink wide-leg sweatpants",
       cat: "fits",
@@ -277,6 +364,77 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "steve-rogers-fit",
+      title: "Steve Rogers: cream tee + khaki chinos",
+      photo: "img/steve-rogers-pin.jpg",
+      alt: "Full outfit: fitted cream crewneck tee, relaxed khaki chinos, dark brown leather boots and a black leather jacket carried over the arm",
+      intro: "Captain America on his day off. A fitted cream tee and worn-in khakis, with brown boots and a leather jacket for later.",
+      pieces: [
+        { piece: "Top", item: "steve-rogers-fit", name: "Fitted cream crewneck tee" },
+        { piece: "Bottoms", name: "Relaxed khaki chinos", link: "https://link.amazon/B02cy9blM" },
+        { piece: "Jacket", name: "Black leather jacket" },
+        { piece: "Shoes", name: "Dark brown leather boots" }
+      ]
+    },
+    {
+      id: "wolverine-fit",
+      title: "Wolverine: leather jacket + white tee + jeans",
+      photo: "img/wolverine-pin.jpg",
+      alt: "Full outfit: black leather cafe racer jacket, white crewneck tee, black leather belt, dark-wash straight jeans and black lace-up boots",
+      intro: "Logan never needed more than this. Black leather, a white tee, dark denim and boots that can take a beating.",
+      pieces: [
+        { piece: "Jacket", item: "wolverine-fit", name: "Black leather jacket" },
+        { piece: "Top", name: "White crewneck tee", link: "https://link.amazon/B0eDFGVrV" },
+        { piece: "Bottoms", name: "Dark-wash straight jeans", link: "https://link.amazon/B01ZYhB0Z" },
+        { piece: "Belt", name: "Black leather belt" },
+        { piece: "Shoes", name: "Black lace-up boots" }
+      ]
+    },
+    {
+      id: "rogue-fit",
+      title: "Retro Rogue: leather jacket + olive mini skirt",
+      photo: "img/rogue-pin.jpg",
+      alt: "Full outfit: camo NY cap, layered silver necklaces, oversized brown leather jacket, mustard tank, black double-grommet belt, olive mini skirt, cream shoulder bag, yellow gloves, sheer black tights and black combat boots",
+      intro: "Rogue's green and gold, worn for the street. A brown leather jacket, mustard top and olive mini, with yellow gloves as the nod to the comics.",
+      pieces: [
+        { piece: "Jacket", item: "rogue-fit", name: "Oversized brown leather jacket" },
+        { piece: "Top", name: "Mustard fitted top", link: "https://link.amazon/B06GAgAU7" },
+        { piece: "Bottoms", name: "Olive mini skirt", link: "https://link.amazon/B07lg2W8l" },
+        { piece: "Belt", name: "Black double-grommet belt", link: "https://link.amazon/B02EAbqvN" },
+        { piece: "Shoes", name: "Black combat boots with sheer black tights" },
+        { piece: "Extras", name: "Camo NY cap, yellow gloves, layered silver necklaces and cream shoulder bag" }
+      ]
+    },
+    {
+      id: "cyclops-fit",
+      title: "Cyclops: red shades + leather + black denim",
+      photo: "img/cyclops-pin.jpg",
+      alt: "Full outfit: red-lens wraparound sunglasses, black leather collared jacket, red tee, washed black baggy jeans and red suede sneakers with white stripes",
+      intro: "Scott Summers in red and black. Red-lens shades and a red tee under black leather, with black baggy jeans and red sneakers.",
+      pieces: [
+        { piece: "Shades", item: "cyclops-fit", name: "Red-lens wraparound sunglasses" },
+        { piece: "Jacket", name: "Black leather jacket", link: "https://link.amazon/B01BvSbtO" },
+        { piece: "Top", name: "Red tee", link: "https://link.amazon/B03M4ZlGX" },
+        { piece: "Bottoms", name: "Washed black baggy jeans", link: "https://link.amazon/B0fDe2QTg" },
+        { piece: "Shoes", name: "Red suede sneakers with white stripes" }
+      ]
+    },
+    {
+      id: "loki-fit",
+      title: "Loki: shirt + tie + brown pleated trousers",
+      photo: "img/loki-pin.jpg",
+      alt: "Full outfit: cream and navy NY cap, tan canvas jacket, cream button-up shirt, rust knit tie, black belt, brown pleated wide-leg trousers, black knit tote and brown boots",
+      intro: "Loki's TVA browns, made wearable. A cream shirt and rust tie under a tan jacket, with deep brown pleated wide-legs and brown boots.",
+      pieces: [
+        { piece: "Shirt", item: "loki-fit", name: "Cream button-up shirt" },
+        { piece: "Tie", name: "Rust tie", link: "https://link.amazon/B06teOHNZ" },
+        { piece: "Bottoms", name: "Brown pleated wide-leg trousers", link: "https://link.amazon/B08nrrDpw" },
+        { piece: "Jacket", name: "Tan canvas jacket" },
+        { piece: "Shoes", name: "Brown boots" },
+        { piece: "Extras", name: "Cream and navy NY cap, black belt and black knit tote" }
+      ]
+    },
     {
       id: "pink-sweatpants-fit",
       title: "Black tee + pink sweatpants",
