@@ -56,7 +56,7 @@ window.DEN_DENIM = {
       cat: "fits",
       piece: "Shirt + Trousers",
       photo: "img/all-black-loafers-fit.jpg",
-      alt: "Black button-up shirt worn open at the collar, tucked into black straight-leg trousers with a black leather belt and black penny loafers, with gold glasses, a gold pendant and a gold watch",
+      alt: "Black button-up shirt worn open at the collar, tucked into black straight-leg trousers with a black leather belt and black penny loafers, with a gold pendant and a gold watch",
       note: "Black button-up with a chest pocket, worn open at the collar. Tucked into black straight-leg trousers with a pressed crease that break over black loafers.",
       link: "https://link.amazon/B0bASLBG3",
       label: "shirt",
@@ -429,14 +429,14 @@ window.DEN_DENIM = {
       id: "all-black-loafers-fit",
       title: "Black shirt + black trousers + loafers",
       photo: "img/all-black-loafers-fit.jpg",
-      alt: "Full outfit: gold glasses pushed up, black button-up shirt open at the collar, gold pendant, gold watch, black leather belt, black straight-leg trousers and black penny loafers",
+      alt: "Full outfit: black button-up shirt open at the collar, gold pendant, gold watch, black leather belt, black straight-leg trousers and black penny loafers",
       intro: "All black, dressed up. An open-collar button-up tucked into creased trousers, black loafers and gold accents.",
       pieces: [
         { piece: "Top", item: "black-shirt-black-trousers", name: "Black button-up shirt" },
         { piece: "Bottoms", name: "Black straight-leg trousers", link: "https://link.amazon/B0deM7gHk" },
         { piece: "Belt", name: "Black leather belt" },
         { piece: "Shoes", name: "Black penny loafers" },
-        { piece: "Extras", name: "Gold glasses, gold pendant and gold watch" }
+        { piece: "Extras", name: "Gold pendant, gold ring and gold watch" }
       ]
     },
     {
