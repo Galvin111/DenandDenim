@@ -34,6 +34,53 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "black-tee-dark-wash-jeans",
+      name: "Black tee + dark-wash baggy jeans + wheat boots",
+      cat: "fits",
+      piece: "Tee + Jeans + Boots",
+      photo: "img/black-tee-leopard-belt-fit.jpg",
+      alt: "Faded black tee tucked into dark-wash baggy jeans with a leopard print belt, a gold chain, a gold bracelet and wheat work boots",
+      note: "Faded black tee with short sleeves, front-tucked into dark-wash baggy jeans with fading at the thighs. The wide legs stack over wheat work boots.",
+      link: "https://link.amazon/B09cWsjNB",
+      label: "tee",
+      link2: "https://link.amazon/B05vLKjoL",
+      label2: "jeans",
+      link3: "https://link.amazon/B056omIWg",
+      label3: "boots",
+      added: "2026-12-21",
+      look: "leopard-belt-fit"
+    },
+    {
+      id: "black-shirt-black-trousers",
+      name: "Black button-up shirt + black straight-leg trousers",
+      cat: "fits",
+      piece: "Shirt + Trousers",
+      photo: "img/all-black-loafers-fit.jpg",
+      alt: "Black button-up shirt worn open at the collar, tucked into black straight-leg trousers with a black leather belt and black penny loafers, with gold glasses, a gold pendant and a gold watch",
+      note: "Black button-up with a chest pocket, worn open at the collar. Tucked into black straight-leg trousers with a pressed crease that break over black loafers.",
+      link: "https://link.amazon/B0bASLBG3",
+      label: "shirt",
+      link2: "https://link.amazon/B0deM7gHk",
+      label2: "trousers",
+      added: "2026-12-21",
+      look: "all-black-loafers-fit"
+    },
+    {
+      id: "black-tank-blue-sweatpants",
+      name: "Black ribbed tank + royal blue wide-leg sweatpants",
+      cat: "fits",
+      piece: "Tank + Sweatpants",
+      photo: "img/blue-sweatpants-tank-fit.jpg",
+      alt: "Black ribbed tank top worn with royal blue wide-leg sweatpants, white low-top sneakers, a silver chain and a silver watch",
+      note: "Black ribbed tank with a scoop neck. Royal blue wide-leg sweatpants with a drawstring waist that fall straight to white low-top sneakers.",
+      link: "https://link.amazon/B082CofgB",
+      label: "tank",
+      link2: "https://link.amazon/B07UeqGO9",
+      label2: "sweatpants",
+      added: "2026-12-21",
+      look: "blue-sweatpants-fit"
+    },
+    {
       id: "steve-rogers-fit",
       name: "Steve Rogers fit: fitted cream tee + khaki chinos",
       cat: "fits",
@@ -364,6 +411,47 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "leopard-belt-fit",
+      title: "Black tee + dark-wash jeans + leopard belt",
+      photo: "img/black-tee-leopard-belt-fit.jpg",
+      alt: "Full outfit: faded black tee, gold chain and bracelet, leopard print belt with a silver star buckle, dark-wash baggy jeans and wheat work boots",
+      intro: "Black tee, dark denim and wheat boots, with a leopard print belt doing all the talking.",
+      pieces: [
+        { piece: "Top", item: "black-tee-dark-wash-jeans", name: "Faded black tee" },
+        { piece: "Bottoms", name: "Dark-wash baggy jeans", link: "https://link.amazon/B05vLKjoL" },
+        { piece: "Shoes", name: "Wheat work boots", link: "https://link.amazon/B056omIWg" },
+        { piece: "Belt", name: "Leopard print belt with a silver star buckle" },
+        { piece: "Extras", name: "Gold chain and gold bracelet" }
+      ]
+    },
+    {
+      id: "all-black-loafers-fit",
+      title: "Black shirt + black trousers + loafers",
+      photo: "img/all-black-loafers-fit.jpg",
+      alt: "Full outfit: gold glasses pushed up, black button-up shirt open at the collar, gold pendant, gold watch, black leather belt, black straight-leg trousers and black penny loafers",
+      intro: "All black, dressed up. An open-collar button-up tucked into creased trousers, black loafers and gold accents.",
+      pieces: [
+        { piece: "Top", item: "black-shirt-black-trousers", name: "Black button-up shirt" },
+        { piece: "Bottoms", name: "Black straight-leg trousers", link: "https://link.amazon/B0deM7gHk" },
+        { piece: "Belt", name: "Black leather belt" },
+        { piece: "Shoes", name: "Black penny loafers" },
+        { piece: "Extras", name: "Gold glasses, gold pendant and gold watch" }
+      ]
+    },
+    {
+      id: "blue-sweatpants-fit",
+      title: "Black tank + royal blue sweatpants",
+      photo: "img/blue-sweatpants-tank-fit.jpg",
+      alt: "Full outfit: silver chain, black ribbed tank top, silver watch, royal blue wide-leg sweatpants and white low-top sneakers",
+      intro: "Night out, easy mode. A black ribbed tank, bright blue wide-leg sweats and clean white sneakers.",
+      pieces: [
+        { piece: "Top", item: "black-tank-blue-sweatpants", name: "Black ribbed tank" },
+        { piece: "Bottoms", name: "Royal blue wide-leg sweatpants", link: "https://link.amazon/B07UeqGO9" },
+        { piece: "Shoes", name: "White low-top sneakers" },
+        { piece: "Extras", name: "Silver chain and silver watch" }
+      ]
+    },
     {
       id: "steve-rogers-fit",
       title: "Steve Rogers: cream tee + khaki chinos",
