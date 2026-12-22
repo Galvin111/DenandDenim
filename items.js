@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "midnight-arcade-cargo",
+      name: "Midnight Arcade Cargo: black baby tee + olive cargo pants + white chunky sneakers",
+      cat: "fits",
+      piece: "Tee + Pants + Sneakers + Belt",
+      photo: "img/midnight-arcade-cargo.jpg",
+      alt: "Full outfit: black baby tee, olive cargo pants, white chunky sneakers and silver chain belt",
+      note: "Black baby tee, olive cargo pants, white chunky sneakers and silver chain belt, worn together.",
+      link: "https://link.amazon/B090VHcv1",
+      label: "tee",
+      link2: "https://link.amazon/B03xdh7pk",
+      label2: "pants",
+      link3: "https://link.amazon/B03zMgp0K",
+      label3: "sneakers",
+      link4: "https://link.amazon/B05AwxTx0",
+      label4: "belt",
+      added: "2026-12-22",
+      look: "midnight-arcade-cargo"
+    },
+    {
       id: "black-tee-dark-wash-jeans",
       name: "Black tee + dark-wash baggy jeans + wheat boots",
       cat: "fits",
@@ -411,6 +430,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "midnight-arcade-cargo",
+      title: "Midnight Arcade Cargo: black baby tee + olive cargo pants + white chunky sneakers",
+      photo: "img/midnight-arcade-cargo.jpg",
+      alt: "Full outfit: black baby tee, olive cargo pants, white chunky sneakers and silver chain belt",
+      intro: "Black baby tee, olive cargo pants, white chunky sneakers and silver chain belt, worn together.",
+      pieces: [
+        { piece: "Tee", name: "Black baby tee", link: "https://link.amazon/B090VHcv1" },
+        { piece: "Pants", name: "Olive cargo pants", link: "https://link.amazon/B03xdh7pk" },
+        { piece: "Sneakers", name: "White chunky sneakers", link: "https://link.amazon/B03zMgp0K" },
+        { piece: "Belt", name: "Silver chain belt", link: "https://link.amazon/B05AwxTx0" }
+      ]
+    },
     {
       id: "leopard-belt-fit",
       title: "Black tee + dark-wash jeans + leopard belt",
