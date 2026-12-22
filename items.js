@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "coastal-morning-blues",
+      name: "Coastal Morning Blues: light blue linen shirt + white crewneck tee + beige drawstring pants",
+      cat: "fits",
+      piece: "Shirt + Tee + Pants + Loafers",
+      photo: "img/coastal-morning-blues.jpg",
+      alt: "Full outfit: light blue linen shirt, white crewneck tee, beige drawstring pants and tan suede loafers",
+      note: "Light blue linen shirt, white crewneck tee, beige drawstring pants and tan suede loafers, worn together.",
+      link: "https://link.amazon/B0gafNocA",
+      label: "shirt",
+      link2: "https://link.amazon/B023L1t32",
+      label2: "tee",
+      link3: "https://link.amazon/B031I6DO2",
+      label3: "pants",
+      link4: "https://link.amazon/B0fRNUEl8",
+      label4: "loafers",
+      added: "2026-12-22",
+      look: "coastal-morning-blues"
+    },
+    {
       id: "midnight-arcade-cargo",
       name: "Midnight Arcade Cargo: black baby tee + olive cargo pants + white chunky sneakers",
       cat: "fits",
@@ -430,6 +449,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "coastal-morning-blues",
+      title: "Coastal Morning Blues: light blue linen shirt + white crewneck tee + beige drawstring pants",
+      photo: "img/coastal-morning-blues.jpg",
+      alt: "Full outfit: light blue linen shirt, white crewneck tee, beige drawstring pants and tan suede loafers",
+      intro: "Light blue linen shirt, white crewneck tee, beige drawstring pants and tan suede loafers, worn together.",
+      pieces: [
+        { piece: "Shirt", name: "Light blue linen shirt", link: "https://link.amazon/B0gafNocA" },
+        { piece: "Tee", name: "White crewneck tee", link: "https://link.amazon/B023L1t32" },
+        { piece: "Pants", name: "Beige drawstring pants", link: "https://link.amazon/B031I6DO2" },
+        { piece: "Loafers", name: "Tan suede loafers", link: "https://link.amazon/B0fRNUEl8" }
+      ]
+    },
     {
       id: "midnight-arcade-cargo",
       title: "Midnight Arcade Cargo: black baby tee + olive cargo pants + white chunky sneakers",
