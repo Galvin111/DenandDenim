@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "harbor-morning-polish",
+      name: "Harbor Morning Polish: navy cable knit sweater + white oxford shirt + stone chinos",
+      cat: "fits",
+      piece: "Sweater + Shirt + Chinos + Shoes",
+      photo: "img/harbor-morning-polish.jpg",
+      alt: "Full outfit: navy cable knit sweater, white oxford shirt, stone chinos and brown boat shoes",
+      note: "Navy cable knit sweater, white oxford shirt, stone chinos and brown boat shoes, worn together.",
+      link: "https://link.amazon/B0a9SlK4P",
+      label: "sweater",
+      link2: "https://link.amazon/B033lnK0q",
+      label2: "shirt",
+      link3: "https://link.amazon/B01ncapBY",
+      label3: "chinos",
+      link4: "https://link.amazon/B0b65XNGQ",
+      label4: "shoes",
+      added: "2026-12-24",
+      look: "harbor-morning-polish"
+    },
+    {
       id: "midnight-zip-up",
       name: "Midnight Zip-Up: black rhinestone hoodie + dark grey baggy jeans + black studded belt",
       cat: "fits",
@@ -487,6 +506,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "harbor-morning-polish",
+      title: "Harbor Morning Polish: navy cable knit sweater + white oxford shirt + stone chinos",
+      photo: "img/harbor-morning-polish.jpg",
+      alt: "Full outfit: navy cable knit sweater, white oxford shirt, stone chinos and brown boat shoes",
+      intro: "Navy cable knit sweater, white oxford shirt, stone chinos and brown boat shoes, worn together.",
+      pieces: [
+        { piece: "Sweater", name: "Navy cable knit sweater", link: "https://link.amazon/B0a9SlK4P" },
+        { piece: "Shirt", name: "White oxford shirt", link: "https://link.amazon/B033lnK0q" },
+        { piece: "Chinos", name: "Stone chinos", link: "https://link.amazon/B01ncapBY" },
+        { piece: "Shoes", name: "Brown boat shoes", link: "https://link.amazon/B0b65XNGQ" }
+      ]
+    },
     {
       id: "midnight-zip-up",
       title: "Midnight Zip-Up: black rhinestone hoodie + dark grey baggy jeans + black studded belt",
