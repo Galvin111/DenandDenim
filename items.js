@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "private-library-afternoon",
+      name: "Private Library Afternoon: brown herringbone blazer + cream turtleneck + charcoal trousers",
+      cat: "fits",
+      piece: "Blazer + Turtleneck + Trousers + Loafers + Watch",
+      photo: "img/private-library-afternoon.jpg",
+      alt: "Full outfit: brown herringbone blazer, cream turtleneck, charcoal trousers, dark brown loafers and brown leather watch",
+      note: "Brown herringbone blazer, cream turtleneck, charcoal trousers, dark brown loafers and brown leather watch, worn together.",
+      link: "https://link.amazon/B0fM56NCp",
+      label: "blazer",
+      link2: "https://link.amazon/B043jQOWV",
+      label2: "turtleneck",
+      link3: "https://link.amazon/B0gN0CHQx",
+      label3: "trousers",
+      link4: "https://link.amazon/B099hEReK",
+      label4: "loafers",
+      added: "2026-12-24",
+      look: "private-library-afternoon"
+    },
+    {
       id: "harbor-morning-polish",
       name: "Harbor Morning Polish: navy cable knit sweater + white oxford shirt + stone chinos",
       cat: "fits",
@@ -506,6 +525,20 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "private-library-afternoon",
+      title: "Private Library Afternoon: brown herringbone blazer + cream turtleneck + charcoal trousers",
+      photo: "img/private-library-afternoon.jpg",
+      alt: "Full outfit: brown herringbone blazer, cream turtleneck, charcoal trousers, dark brown loafers and brown leather watch",
+      intro: "Brown herringbone blazer, cream turtleneck, charcoal trousers, dark brown loafers and brown leather watch, worn together.",
+      pieces: [
+        { piece: "Blazer", name: "Brown herringbone blazer", link: "https://link.amazon/B0fM56NCp" },
+        { piece: "Turtleneck", name: "Cream turtleneck", link: "https://link.amazon/B043jQOWV" },
+        { piece: "Trousers", name: "Charcoal trousers", link: "https://link.amazon/B0gN0CHQx" },
+        { piece: "Loafers", name: "Dark brown loafers", link: "https://link.amazon/B099hEReK" },
+        { piece: "Watch", name: "Brown leather watch", link: "https://link.amazon/B0iqvE2Ot" }
+      ]
+    },
     {
       id: "harbor-morning-polish",
       title: "Harbor Morning Polish: navy cable knit sweater + white oxford shirt + stone chinos",
