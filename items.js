@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "midnight-zip-up",
+      name: "Midnight Zip-Up: black rhinestone hoodie + dark grey baggy jeans + black studded belt",
+      cat: "fits",
+      piece: "Hoodie + Jeans + Belt + Necklace",
+      photo: "img/midnight-zip-up.jpg",
+      alt: "Full outfit: black rhinestone hoodie, dark grey baggy jeans, black studded belt and silver chain necklace",
+      note: "Black rhinestone hoodie, dark grey baggy jeans, black studded belt and silver chain necklace, worn together.",
+      link: "https://link.amazon/B0aoB9p9q",
+      label: "hoodie",
+      link2: "https://link.amazon/B09anYaxw",
+      label2: "jeans",
+      link3: "https://link.amazon/B0iAg5jOn",
+      label3: "belt",
+      link4: "https://link.amazon/B039c3N5S",
+      label4: "necklace",
+      added: "2026-12-24",
+      look: "midnight-zip-up"
+    },
+    {
       id: "skate-lot-throwback",
       name: "Skate Lot Throwback: red graphic tee + white long-sleeve tee + baggy denim jorts",
       cat: "fits",
@@ -468,6 +487,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "midnight-zip-up",
+      title: "Midnight Zip-Up: black rhinestone hoodie + dark grey baggy jeans + black studded belt",
+      photo: "img/midnight-zip-up.jpg",
+      alt: "Full outfit: black rhinestone hoodie, dark grey baggy jeans, black studded belt and silver chain necklace",
+      intro: "Black rhinestone hoodie, dark grey baggy jeans, black studded belt and silver chain necklace, worn together.",
+      pieces: [
+        { piece: "Hoodie", name: "Black rhinestone hoodie", link: "https://link.amazon/B0aoB9p9q" },
+        { piece: "Jeans", name: "Dark grey baggy jeans", link: "https://link.amazon/B09anYaxw" },
+        { piece: "Belt", name: "Black studded belt", link: "https://link.amazon/B0iAg5jOn" },
+        { piece: "Necklace", name: "Silver chain necklace", link: "https://link.amazon/B039c3N5S" }
+      ]
+    },
     {
       id: "skate-lot-throwback",
       title: "Skate Lot Throwback: red graphic tee + white long-sleeve tee + baggy denim jorts",
