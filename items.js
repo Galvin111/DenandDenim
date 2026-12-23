@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "tennis-club-weekend",
+      name: "Tennis Club Weekend: cream cricket sweater + white polo shirt + white pleated shorts",
+      cat: "fits",
+      piece: "Sweater + Shirt + Shorts + Sneakers",
+      photo: "img/tennis-club-weekend.jpg",
+      alt: "Full outfit: cream cricket sweater, white polo shirt, white pleated shorts and white leather sneakers",
+      note: "Cream cricket sweater, white polo shirt, white pleated shorts and white leather sneakers, worn together.",
+      link: "https://link.amazon/B01NGuvsH",
+      label: "sweater",
+      link2: "https://link.amazon/B0eCrLccH",
+      label2: "shirt",
+      link3: "https://link.amazon/B07tCUJ6r",
+      label3: "shorts",
+      link4: "https://link.amazon/B0g4y3l4g",
+      label4: "sneakers",
+      added: "2026-12-24",
+      look: "tennis-club-weekend"
+    },
+    {
       id: "private-library-afternoon",
       name: "Private Library Afternoon: brown herringbone blazer + cream turtleneck + charcoal trousers",
       cat: "fits",
@@ -525,6 +544,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "tennis-club-weekend",
+      title: "Tennis Club Weekend: cream cricket sweater + white polo shirt + white pleated shorts",
+      photo: "img/tennis-club-weekend.jpg",
+      alt: "Full outfit: cream cricket sweater, white polo shirt, white pleated shorts and white leather sneakers",
+      intro: "Cream cricket sweater, white polo shirt, white pleated shorts and white leather sneakers, worn together.",
+      pieces: [
+        { piece: "Sweater", name: "Cream cricket sweater", link: "https://link.amazon/B01NGuvsH" },
+        { piece: "Shirt", name: "White polo shirt", link: "https://link.amazon/B0eCrLccH" },
+        { piece: "Shorts", name: "White pleated shorts", link: "https://link.amazon/B07tCUJ6r" },
+        { piece: "Sneakers", name: "White leather sneakers", link: "https://link.amazon/B0g4y3l4g" }
+      ]
+    },
     {
       id: "private-library-afternoon",
       title: "Private Library Afternoon: brown herringbone blazer + cream turtleneck + charcoal trousers",
