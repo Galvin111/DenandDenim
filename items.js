@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "skate-lot-throwback",
+      name: "Skate Lot Throwback: red graphic tee + white long-sleeve tee + baggy denim jorts",
+      cat: "fits",
+      piece: "Tee + Tee + Jorts + Shoes + Socks",
+      photo: "img/skate-lot-throwback.jpg",
+      alt: "Full outfit: red graphic tee, white long-sleeve tee, baggy denim jorts, black skate shoes and white crew socks",
+      note: "Red graphic tee, white long-sleeve tee, baggy denim jorts, black skate shoes and white crew socks, worn together.",
+      link: "https://link.amazon/B06pRWsKw",
+      label: "tee",
+      link2: "https://link.amazon/B0i3Z3xpm",
+      label2: "tee",
+      link3: "https://link.amazon/B033wFhrv",
+      label3: "jorts",
+      link4: "https://link.amazon/B0febCdeH",
+      label4: "shoes",
+      added: "2026-12-24",
+      look: "skate-lot-throwback"
+    },
+    {
       id: "coastal-morning-blues",
       name: "Coastal Morning Blues: light blue linen shirt + white crewneck tee + beige drawstring pants",
       cat: "fits",
@@ -449,6 +468,20 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "skate-lot-throwback",
+      title: "Skate Lot Throwback: red graphic tee + white long-sleeve tee + baggy denim jorts",
+      photo: "img/skate-lot-throwback.jpg",
+      alt: "Full outfit: red graphic tee, white long-sleeve tee, baggy denim jorts, black skate shoes and white crew socks",
+      intro: "Red graphic tee, white long-sleeve tee, baggy denim jorts, black skate shoes and white crew socks, worn together.",
+      pieces: [
+        { piece: "Tee", name: "Red graphic tee", link: "https://link.amazon/B06pRWsKw" },
+        { piece: "Tee", name: "White long-sleeve tee", link: "https://link.amazon/B0i3Z3xpm" },
+        { piece: "Jorts", name: "Baggy denim jorts", link: "https://link.amazon/B033wFhrv" },
+        { piece: "Shoes", name: "Black skate shoes", link: "https://link.amazon/B0febCdeH" },
+        { piece: "Socks", name: "White crew socks", link: "https://link.amazon/B0febCdeH" }
+      ]
+    },
     {
       id: "coastal-morning-blues",
       title: "Coastal Morning Blues: light blue linen shirt + white crewneck tee + beige drawstring pants",
