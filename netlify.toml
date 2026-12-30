@@ -1,0 +1,12 @@
+# The website lives at https://denanddenim.pages.dev (Cloudflare Pages).
+# This file is only read by Netlify, the old address: it sends every old link to the same page there.
+
+[build]
+  # Skip Netlify for normal publishes, so its free credits are not used up. It only updates when this file changes.
+  ignore = "git diff --quiet HEAD^ HEAD -- netlify.toml"
+
+[[redirects]]
+  from = "/*"
+  to = "https://denanddenim.pages.dev/:splat"
+  status = 301
+  force = true
