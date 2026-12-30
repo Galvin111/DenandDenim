@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "burnt-orange-music-loft",
+      name: "Burnt Orange Music Loft: orange swivel chair + silver CD player + black CD rack",
+      cat: "room",
+      piece: "Chair + Player + Rack + Rug",
+      photo: "img/burnt-orange-music-loft.jpg",
+      alt: "Full room: orange swivel chair, silver CD player, black CD rack and brown geometric rug",
+      note: "Orange swivel chair, silver CD player, black CD rack and brown geometric rug, styled together in one room.",
+      link: "https://link.amazon/B00CWIKBv",
+      label: "chair",
+      link2: "https://link.amazon/B0dwNvi2r",
+      label2: "player",
+      link3: "https://link.amazon/B005kW56M",
+      label3: "rack",
+      link4: "https://link.amazon/B09PKLpzd",
+      label4: "rug",
+      added: "2026-12-30",
+      look: "burnt-orange-music-loft"
+    },
+    {
       id: "chrome-bachelor-den",
       name: "Chrome Bachelor Den: silver arc floor lamp + black faux leather lounge chair + silver side table",
       cat: "room",
@@ -620,6 +639,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "burnt-orange-music-loft",
+      title: "Burnt Orange Music Loft: orange swivel chair + silver CD player + black CD rack",
+      photo: "img/burnt-orange-music-loft.jpg",
+      alt: "Full room: orange swivel chair, silver CD player, black CD rack and brown geometric rug",
+      intro: "Orange swivel chair, silver CD player, black CD rack and brown geometric rug, styled together in one room.",
+      pieces: [
+        { piece: "Chair", name: "Orange swivel chair", link: "https://link.amazon/B00CWIKBv" },
+        { piece: "Player", name: "Silver CD player", link: "https://link.amazon/B0dwNvi2r" },
+        { piece: "Rack", name: "Black CD rack", link: "https://link.amazon/B005kW56M" },
+        { piece: "Rug", name: "Brown geometric rug", link: "https://link.amazon/B09PKLpzd" }
+      ]
+    },
     {
       id: "chrome-bachelor-den",
       title: "Chrome Bachelor Den: silver arc floor lamp + black faux leather lounge chair + silver side table",
