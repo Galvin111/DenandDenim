@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "chrome-bachelor-den",
+      name: "Chrome Bachelor Den: silver arc floor lamp + black faux leather lounge chair + silver side table",
+      cat: "room",
+      piece: "Lamp + Chair + Table + Rug",
+      photo: "img/chrome-bachelor-den.jpg",
+      alt: "Full room: silver arc floor lamp, black faux leather lounge chair, silver side table and grey shag rug",
+      note: "Silver arc floor lamp, black faux leather lounge chair, silver side table and grey shag rug, styled together in one room.",
+      link: "https://link.amazon/B09ILGaZd",
+      label: "lamp",
+      link2: "https://link.amazon/B07VM2vnD",
+      label2: "chair",
+      link3: "https://link.amazon/B01EFYH2A",
+      label3: "table",
+      link4: "https://link.amazon/B0bfzan3m",
+      label4: "rug",
+      added: "2026-12-30",
+      look: "chrome-bachelor-den"
+    },
+    {
       id: "midnight-reading-corner",
       name: "Midnight Reading Corner: brown accent chair + black floor lamp + walnut side table",
       cat: "room",
@@ -601,6 +620,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "chrome-bachelor-den",
+      title: "Chrome Bachelor Den: silver arc floor lamp + black faux leather lounge chair + silver side table",
+      photo: "img/chrome-bachelor-den.jpg",
+      alt: "Full room: silver arc floor lamp, black faux leather lounge chair, silver side table and grey shag rug",
+      intro: "Silver arc floor lamp, black faux leather lounge chair, silver side table and grey shag rug, styled together in one room.",
+      pieces: [
+        { piece: "Lamp", name: "Silver arc floor lamp", link: "https://link.amazon/B09ILGaZd" },
+        { piece: "Chair", name: "Black faux leather lounge chair", link: "https://link.amazon/B07VM2vnD" },
+        { piece: "Table", name: "Silver side table", link: "https://link.amazon/B01EFYH2A" },
+        { piece: "Rug", name: "Grey shag rug", link: "https://link.amazon/B0bfzan3m" }
+      ]
+    },
     {
       id: "midnight-reading-corner",
       title: "Midnight Reading Corner: brown accent chair + black floor lamp + walnut side table",
