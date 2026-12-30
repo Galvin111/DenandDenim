@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "pit-lane-princess",
+      name: "Pit Lane Princess: white cami top + grey pleated skirt + black leg warmers + black platform boots",
+      cat: "fits",
+      piece: "Top + Skirt + Warmers + Boots",
+      photo: "img/pit-lane-princess.jpg",
+      alt: "Full outfit: white cami top, grey pleated skirt, black leg warmers and black platform boots",
+      note: "White cami top, grey pleated skirt, black leg warmers and black platform boots, worn together.",
+      link: "https://link.amazon/B0hOG859c",
+      label: "top",
+      link2: "https://link.amazon/B00zSSo9G",
+      label2: "skirt",
+      link3: "https://link.amazon/B02f4bJe6",
+      label3: "warmers",
+      link4: "https://link.amazon/B09TQoN9y",
+      label4: "boots",
+      added: "2026-12-30",
+      look: "pit-lane-princess"
+    },
+    {
       id: "warm-minimal-studio",
       name: "Warm Minimal Studio: black platform bed + rust duvet cover + white paper lantern + beige jute rug",
       cat: "room",
@@ -563,6 +582,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "pit-lane-princess",
+      title: "Pit Lane Princess: white cami top + grey pleated skirt + black leg warmers + black platform boots",
+      photo: "img/pit-lane-princess.jpg",
+      alt: "Full outfit: white cami top, grey pleated skirt, black leg warmers and black platform boots",
+      intro: "White cami top, grey pleated skirt, black leg warmers and black platform boots, worn together.",
+      pieces: [
+        { piece: "Top", name: "White cami top", link: "https://link.amazon/B0hOG859c" },
+        { piece: "Skirt", name: "Grey pleated skirt", link: "https://link.amazon/B00zSSo9G" },
+        { piece: "Warmers", name: "Black leg warmers", link: "https://link.amazon/B02f4bJe6" },
+        { piece: "Boots", name: "Black platform boots", link: "https://link.amazon/B09TQoN9y" }
+      ]
+    },
     {
       id: "warm-minimal-studio",
       title: "Warm Minimal Studio: black platform bed + rust duvet cover + white paper lantern + beige jute rug",
