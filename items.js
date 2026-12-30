@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "warm-minimal-studio",
+      name: "Warm Minimal Studio: black platform bed + rust duvet cover + white paper lantern + beige jute rug",
+      cat: "room",
+      piece: "Bed + Cover + Lantern + Rug",
+      photo: "img/warm-minimal-studio.jpg",
+      alt: "Full room: black platform bed, rust duvet cover, white paper lantern and beige jute rug",
+      note: "Black platform bed, rust duvet cover, white paper lantern and beige jute rug, styled together in one room.",
+      link: "https://link.amazon/B0ecmwZlC",
+      label: "bed",
+      link2: "https://link.amazon/B00zp0NlF",
+      label2: "cover",
+      link3: "https://link.amazon/B0f88RIMB",
+      label3: "lantern",
+      link4: "https://link.amazon/B0cYI8ZGJ",
+      label4: "rug",
+      added: "2026-12-30",
+      look: "warm-minimal-studio"
+    },
+    {
       id: "tennis-club-weekend",
       name: "Tennis Club Weekend: cream cricket sweater + white polo shirt + white pleated shorts",
       cat: "fits",
@@ -544,6 +563,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "warm-minimal-studio",
+      title: "Warm Minimal Studio: black platform bed + rust duvet cover + white paper lantern + beige jute rug",
+      photo: "img/warm-minimal-studio.jpg",
+      alt: "Full room: black platform bed, rust duvet cover, white paper lantern and beige jute rug",
+      intro: "Black platform bed, rust duvet cover, white paper lantern and beige jute rug, styled together in one room.",
+      pieces: [
+        { piece: "Bed", name: "Black platform bed", link: "https://link.amazon/B0ecmwZlC" },
+        { piece: "Cover", name: "Rust duvet cover", link: "https://link.amazon/B00zp0NlF" },
+        { piece: "Lantern", name: "White paper lantern", link: "https://link.amazon/B0f88RIMB" },
+        { piece: "Rug", name: "Beige jute rug", link: "https://link.amazon/B0cYI8ZGJ" }
+      ]
+    },
     {
       id: "tennis-club-weekend",
       title: "Tennis Club Weekend: cream cricket sweater + white polo shirt + white pleated shorts",
