@@ -27,7 +27,7 @@
 */
 window.DEN_DENIM = {
   site: {
-    pinterest: "https://www.pinterest.com/denanddenim/", // change to your real Pinterest profile link
+    pinterest: "https://www.pinterest.com/garoudesu/",   // your Pinterest profile link
     tiktok: "https://www.tiktok.com/@denanddenim",        // change to your real TikTok profile link
     email: ""                                           // optional: a contact email for the About page
   },
