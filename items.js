@@ -34,6 +34,25 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "midnight-reading-corner",
+      name: "Midnight Reading Corner: brown accent chair + black floor lamp + walnut side table",
+      cat: "room",
+      piece: "Chair + Lamp + Table + Blanket",
+      photo: "img/midnight-reading-corner.jpg",
+      alt: "Full room: brown accent chair, black floor lamp, walnut side table and grey throw blanket",
+      note: "Brown accent chair, black floor lamp, walnut side table and grey throw blanket, styled together in one room.",
+      link: "https://link.amazon/B09GFstUy",
+      label: "chair",
+      link2: "https://link.amazon/B06yg80bv",
+      label2: "lamp",
+      link3: "https://link.amazon/B047XrZKi",
+      label3: "table",
+      link4: "https://link.amazon/B0eRIukzt",
+      label4: "blanket",
+      added: "2026-12-30",
+      look: "midnight-reading-corner"
+    },
+    {
       id: "pit-lane-princess",
       name: "Pit Lane Princess: white cami top + grey pleated skirt + black leg warmers + black platform boots",
       cat: "fits",
@@ -582,6 +601,19 @@ window.DEN_DENIM = {
     Add  link: "..."  to such a piece only if you start selling it too.
   */
   looks: [
+    {
+      id: "midnight-reading-corner",
+      title: "Midnight Reading Corner: brown accent chair + black floor lamp + walnut side table",
+      photo: "img/midnight-reading-corner.jpg",
+      alt: "Full room: brown accent chair, black floor lamp, walnut side table and grey throw blanket",
+      intro: "Brown accent chair, black floor lamp, walnut side table and grey throw blanket, styled together in one room.",
+      pieces: [
+        { piece: "Chair", name: "Brown accent chair", link: "https://link.amazon/B09GFstUy" },
+        { piece: "Lamp", name: "Black floor lamp", link: "https://link.amazon/B06yg80bv" },
+        { piece: "Table", name: "Walnut side table", link: "https://link.amazon/B047XrZKi" },
+        { piece: "Blanket", name: "Grey throw blanket", link: "https://link.amazon/B0eRIukzt" }
+      ]
+    },
     {
       id: "pit-lane-princess",
       title: "Pit Lane Princess: white cami top + grey pleated skirt + black leg warmers + black platform boots",
