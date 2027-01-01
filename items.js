@@ -34,6 +34,19 @@ window.DEN_DENIM = {
 
   items: [
     {
+      id: "vinyl-listening-room",
+      name: "Vinyl listening corner: orange glass lamp + turntable + record cabinet",
+      cat: "room",
+      piece: "Lamp + Turntable + Cabinet",
+      photo: "img/vinyl-listening-room.jpg",
+      alt: "Full room: wood record cabinet on black legs with a turntable, two bookshelf speakers and a glowing orange lamp, a green corduroy sofa, walnut coffee table and red patterned rug",
+      note: "A turntable, two bookshelf speakers and a glowing orange lamp on a wood record cabinet, in warm afternoon light.",
+      link: "https://link.amazon/B0hPdQDf2",
+      label: "lamp",
+      added: "2026-12-29",
+      look: "vinyl-listening-room"
+    },
+    {
       id: "burnt-orange-music-loft",
       name: "Burnt Orange Music Loft: orange swivel chair + silver CD player + black CD rack",
       cat: "room",
@@ -1092,6 +1105,23 @@ window.DEN_DENIM = {
         { piece: "Bottoms", name: "Washed black wide-leg jeans" },
         { piece: "Shoes", name: "Wheat work boots" },
         { piece: "Extras", name: "Black belt with carabiner clip" }
+      ]
+    },
+    {
+      id: "vinyl-listening-room",
+      title: "Mid-century vinyl listening room",
+      photo: "img/vinyl-listening-room.jpg",
+      alt: "Full room: wood record cabinet on black legs with a turntable, two bookshelf speakers and a glowing orange lamp, a green corduroy sofa, walnut coffee table and red patterned rug",
+      intro: "A corner made for playing records. The cabinet holds the vinyl, the turntable and speakers sit on top, and one orange lamp warms up the whole room.",
+      // To add a button to a piece below, put  link: "https://link.amazon/..."  after its name.
+      pieces: [
+        { piece: "Lamp", name: "Glowing orange lamp (close match)", link: "https://link.amazon/B0hPdQDf2" },
+        { piece: "Turntable", name: "Wood turntable with a clear lid" },
+        { piece: "Speakers", name: "Wood bookshelf speakers, set of two" },
+        { piece: "Cabinet", name: "Mid-century record cabinet on black legs" },
+        { piece: "Rug", name: "Red patterned vintage-style rug" },
+        { piece: "Table", name: "Oval walnut coffee table" },
+        { piece: "Extras", name: "Green corduroy sofa, rust cushion, cream throw and a tall potted plant" }
       ]
     },
     {

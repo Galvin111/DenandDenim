@@ -58,6 +58,14 @@
     el.innerHTML = list.length ? list.map(lookCard).join('') : '<p class="empty">The first full looks land here soon.</p>';
   }
 
+  // popular looks from Pinterest: <div data-picks="look-id,look-id">  (small photos live in img/picks)
+  for (const el of document.querySelectorAll('[data-picks]')) {
+    const list = el.dataset.picks.split(',').map(id => lookById[id.trim()]).filter(l => l && l.photo);
+    el.innerHTML = list.map(l => `<a class="pick" href="${lookHref(l.id)}"><span class="pp"><img src="${esc(l.photo.replace('img/', 'img/picks/'))}" alt="${esc(l.alt)}" loading="lazy" width="560" height="700"></span><b>${esc(l.title)}</b><span class="go">See every piece</span></a>`).join('');
+    const sec = el.closest('section');
+    if (sec) sec.hidden = !list.length;
+  }
+
   // hero photo follows the first look
   const hero = document.getElementById('heroshot');
   if (hero && looks[0] && looks[0].photo) {
